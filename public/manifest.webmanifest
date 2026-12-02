@@ -1,0 +1,11 @@
+{
+  "name": "Cruzamento",
+  "short_name": "Cruzamento",
+  "description": "Simulador interactivo de cruzamento para FP Básica en Galicia.",
+  "lang": "gl",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f6f2",
+  "theme_color": "#f5f6f2",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
